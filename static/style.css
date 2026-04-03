@@ -1,0 +1,136 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #020617;
+    color: white;
+    overflow-x: hidden;
+}
+
+canvas {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: -1;
+}
+
+/* Layout */
+.container {
+    text-align: center;
+    margin-top: 40px;
+    padding: 20px;
+}
+
+/* Logo */
+.logo {
+    font-size: 3rem;
+    font-weight: bold;
+    background: linear-gradient(90deg,#38bdf8,#818cf8);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Glass card */
+.glass {
+    margin: auto;
+    width: 90%;
+    max-width: 700px;
+    padding: 40px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.05);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 0 40px rgba(56,189,248,0.3);
+}
+/* Floating input */
+.input-group {
+    position: relative;
+    margin-bottom: 25px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    background: rgba(255,255,255,0.08);
+    color: white;
+    outline: none;
+}
+
+.input-group label {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    color: #aaa;
+    transition: 0.3s;
+    pointer-events: none;
+}
+
+.input-group input:focus + label,
+.input-group input:not(:placeholder-shown) + label {
+    top: -10px;
+    left: 8px;
+    font-size: 0.75rem;
+    color: #38bdf8;
+}
+
+/* Row for dropdowns */
+.row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+/* Dropdown */
+.select-group {
+    flex: 1;
+    text-align: left;
+}
+
+.select-group label {
+    font-size: 0.8rem;
+    color: #aaa;
+}
+
+select {
+    width: 100%;
+    padding: 10px;
+    border-radius: 10px;
+    border: none;
+    margin-top: 5px;
+    background: rgba(255,255,255,0.08);
+    color: white;
+    outline: none;
+}
+
+/* Button */
+button {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(90deg,#38bdf8,#818cf8);
+    border: none;
+    border-radius: 12px;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 20px #38bdf8, 0 0 40px #818cf8;
+}
+
+/* Poster */
+.poster {
+    margin-top: 30px;
+    padding: 60px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 0 40px rgba(56,189,248,0.7);
+    transition: 0.3s;
+    font-size: 1.1rem;
+}
+.poster:hover {
+    transform: scale(1.02);
+    box-shadow: 0 0 60px rgba(56,189,248,1);
+}

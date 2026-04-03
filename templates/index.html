@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>VisionPoster</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<canvas id="bg"></canvas>
+
+<div class="container">
+
+    <h1 class="logo">VisionPoster</h1>
+
+    <div class="glass">
+
+        <div class="input-group">
+            <input type="text" id="topic" placeholder=" " required>
+            <label>Enter Topic</label>
+        </div>
+
+        <div class="row">
+            <div class="select-group">
+                <label>Audience</label>
+                <select id="audience">
+                    <option>Students</option>
+                    <option>General Public</option>
+                    <option>Professionals</option>
+                </select>
+            </div>
+
+            <div class="select-group">
+                <label>Tone</label>
+                <select id="tone">
+                    <option>Serious</option>
+                    <option>Fun</option>
+                    <option>Inspirational</option>
+                </select>
+            </div>
+        </div>
+
+        <button onclick="generatePoster()">Generate Poster</button>
+
+        <div id="output"></div>
+
+    </div>
+
+</div>
+
+<script src="/static/script.js"></script>
+
+</body>
+</html>
